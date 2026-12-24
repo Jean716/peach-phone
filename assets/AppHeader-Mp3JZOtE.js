@@ -1,0 +1,1 @@
+import{qt as e}from"./index-qF8rEwdG.js";var t=e();function n({title:e,onBack:n,backLabel:r=`返回桌面`,children:i}){return t.jsxs(`header`,{className:`app-header`,children:[t.jsx(`button`,{type:`button`,className:`round-button app-header__back`,onClick:n,"aria-label":r,children:`‹`}),t.jsx(`h1`,{children:e}),t.jsx(`div`,{children:i})]})}export{n as t};

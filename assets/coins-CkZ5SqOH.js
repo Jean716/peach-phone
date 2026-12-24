@@ -1,0 +1,1 @@
+import{F as e,I as t}from"./index-qF8rEwdG.js";var n=t()(e((e,t)=>({coins:30,earn:t=>e(e=>({coins:e.coins+t})),spend:n=>t().coins<n?!1:(e(e=>({coins:e.coins-n})),!0)}),{name:`peach-phone/coins`,version:1}));export{n as t};

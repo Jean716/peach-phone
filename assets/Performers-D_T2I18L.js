@@ -1,0 +1,1 @@
+import{L as e,qt as t}from"./index-qF8rEwdG.js";var n=t();function r({items:t,animate:r}){return t.map((t,i)=>n.jsx(`span`,{className:`performer`,"data-animate":r||void 0,style:{left:`${t.x}%`,top:`${t.y}%`,width:`${t.size}%`},children:n.jsx(`img`,{className:`move-${t.move}`,src:e(t.assetId).url,alt:``,draggable:!1,style:{animationDelay:`${-(t.delay??0)}s`}})},i))}export{r as t};
